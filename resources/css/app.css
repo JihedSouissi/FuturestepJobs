@@ -1,0 +1,274 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Content from resources/css/welcome.css */
+@layer components {
+    /* Base background styles */
+    .header-bg {
+        background-color: #151515;
+    }
+
+    .body-bg {
+        background-color: #151515;
+    }
+
+    .hero-bg {
+        background-color: #151515;
+    }
+
+    .section-bg {
+        background-color: #151515;
+    }
+
+    /* Main graphic styling */
+    .main-graphic {
+        width: 24rem;
+        height: 24rem;
+        object-fit: cover;
+        border-radius: 50%;
+    }
+
+    /* Custom animations for the welcome page */
+    @keyframes spin-slow {
+        from {
+            transform: rotate(0deg);
+        }
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+    @keyframes float {
+        0%, 100% {
+            transform: translateY(0px);
+        }
+        50% {
+            transform: translateY(-20px);
+        }
+    }
+
+    @keyframes glow {
+        0%, 100% {
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+        }
+        50% {
+            box-shadow: 0 0 40px rgba(59, 130, 246, 0.6);
+        }
+    }
+
+    @keyframes rotate-swing {
+        0%, 100% {
+            transform: rotate(-15deg) scale(1);
+        }
+        25% {
+            transform: rotate(-5deg) scale(1.05);
+        }
+        50% {
+            transform: rotate(15deg) scale(1);
+        }
+        75% {
+            transform: rotate(5deg) scale(0.95);
+        }
+    }
+
+    @keyframes scale-breathe {
+        0%, 100% {
+            transform: scale(1);
+        }
+        50% {
+            transform: scale(1.1);
+        }
+    }
+
+    .animate-spin-slow {
+        animation: spin-slow 20s linear infinite;
+    }
+
+    .animate-rotate-swing {
+        animation: rotate-swing 8s ease-in-out infinite;
+    }
+
+    .animate-scale-breathe {
+        animation: scale-breathe 4s ease-in-out infinite;
+    }
+
+    .animate-float {
+        animation: float 6s ease-in-out infinite;
+    }
+
+    .animate-glow {
+        animation: glow 2s ease-in-out infinite;
+    }
+
+    /* Enhanced gradient backgrounds */
+    .gradient-bg {
+        background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    }
+
+    .gradient-text {
+        background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+        width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: #1e293b;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: #fbbf24;
+        border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+        background: #f59e0b;
+    }
+
+    /* Enhanced hover effects */
+    .service-card {
+        transition: all 0.3s ease;
+        transform: translateY(0);
+    }
+
+    .service-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 30px rgba(251, 191, 36, 0.1);
+    }
+
+    .pricing-card {
+        transition: all 0.3s ease;
+    }
+
+    .pricing-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Loading animation for images */
+    img {
+        transition: opacity 0.3s ease;
+    }
+
+    img:not([src]) {
+        opacity: 0;
+    }
+
+    /* Responsive text adjustments */
+    @media (max-width: 640px) {
+        .hero-title {
+            font-size: 2.5rem;
+            line-height: 1.1;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .hero-title {
+            font-size: 2rem;
+            line-height: 1.2;
+        }
+    }
+
+    /* Enhanced focus states for accessibility */
+    button:focus,
+    a:focus {
+        outline: 2px solid #fbbf24;
+        outline-offset: 2px;
+    }
+
+    /* Smooth scrolling */
+    html {
+        scroll-behavior: smooth;
+    }
+
+    /* Custom gradient overlays */
+    .gradient-overlay {
+        background: linear-gradient(45deg, rgba(59, 130, 246, 0.1) 0%, rgba(147, 51, 234, 0.1) 100%);
+    }
+
+    /* Enhanced card styles */
+    .process-card {
+        background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+        transition: all 0.3s ease;
+    }
+
+    .process-card:hover {
+        background: linear-gradient(135deg, #334155 0%, #475569 100%);
+        transform: translateY(-2px);
+    }
+}
+
+/* Content from resources/css/custom.css */
+@layer base {
+    body {
+        background-color: #151515; /* Original background */
+        color: white;
+    }
+}
+
+@layer components {
+    .section-bg {
+        background-color: #151515;
+    }
+
+    .card-bg {
+        background-color: #1E1E1E;
+        border: 2px solid #fbbf24;
+    }
+
+    .card-bg:hover {
+
+        transform: translateY(-5px);
+        transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+    .cardv2-bg {
+        background-color: #1E1E1E;
+        border: 2px solid #fbbf24;
+    }
+
+    .main-btn {
+        background-color: #fbbf24;
+        color: #151515;
+        border: 2px solid #fbbf24;
+    }
+
+    .main-btn:hover {
+        background-color: transparent;
+        color: #fbbf24;
+    }
+
+    .main1-btn {
+        background-color: #fbbf24;
+        color: #151515;
+        border: 2px solid #fbbf24;
+    }
+
+    .secondary-btn {
+        border: 2px solid #fbbf24;
+        color: #fbbf24;
+    }
+
+    .secondary-btn:hover {
+        background-color: #fbbf24;
+        color: #151515;
+    }
+
+    .custom-select {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none'%3e%3cpath d='M7 7l3-3 3 3m0 6l-3 3-3-3' stroke='%239CA3AF' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3e%3c/svg%3e");
+        background-repeat: no-repeat;
+        background-position: right 0.75rem center;
+        background-size: 1.5em 1.5em;
+        padding-right: 2.5rem; /* Adjust padding to make space for the custom arrow */
+    }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
