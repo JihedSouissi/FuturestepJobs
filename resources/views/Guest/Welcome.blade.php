@@ -43,7 +43,7 @@
 
             <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
                 <!-- Development -->
-                <div class="bg-[#1E1E1E] rounded-xl p-6 text-center hover:bg-[#333333] transition-colors cursor-pointer group border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-6 text-center hover:opacity-90 transition-colors cursor-pointer group border-2 border-yellow-400">
                     <div class="mb-4 flex justify-center">
                         <img src="{{ asset('Images/code.png') }}" alt="Development" class="w-16 h-16 group-hover:scale-110 transition-transform" loading="lazy">
                     </div>
@@ -51,7 +51,7 @@
                 </div>
 
                 <!-- Design & Creative -->
-                <div class="bg-[#1E1E1E] rounded-xl p-6 text-center hover:bg-[#333333] transition-colors cursor-pointer group border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-6 text-center hover:opacity-90 transition-colors cursor-pointer group border-2 border-yellow-400">
                     <div class="mb-4 flex justify-center">
                         <img src="{{ asset('Images/digital-art.png') }}" alt="Design & Creative" class="w-16 h-16 group-hover:scale-110 transition-transform" loading="lazy">
                     </div>
@@ -59,7 +59,7 @@
                 </div>
 
                 <!-- AI Services -->
-                <div class="bg-[#1E1E1E] rounded-xl p-6 text-center hover:bg-[#333333] transition-colors cursor-pointer group border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-6 text-center hover:opacity-90 transition-colors cursor-pointer group border-2 border-yellow-400">
                     <div class="mb-4 flex justify-center">
                         <img src="{{ asset('Images/artificial-intelligence.png') }}" alt="AI Services" class="w-16 h-16 group-hover:scale-110 transition-transform" loading="lazy">
                     </div>
@@ -67,7 +67,7 @@
                 </div>
 
                 <!-- Marketing & Sales -->
-                <div class="bg-[#1E1E1E] rounded-xl p-6 text-center hover:bg-[#333333] transition-colors cursor-pointer group border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-6 text-center hover:opacity-90 transition-colors cursor-pointer group border-2 border-yellow-400">
                     <div class="mb-4 flex justify-center">
                         <img src="{{ asset('Images/marketing.png') }}" alt="Marketing & Sales" class="w-16 h-16 group-hover:scale-110 transition-transform" loading="lazy">
                     </div>
@@ -75,7 +75,7 @@
                 </div>
 
                 <!-- Translation -->
-                <div class="bg-[#1E1E1E] rounded-xl p-6 text-center hover:bg-[#333333] transition-colors cursor-pointer group border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-6 text-center hover:opacity-90 transition-colors cursor-pointer group border-2 border-yellow-400">
                     <div class="mb-4 flex justify-center">
                         <img src="{{ asset('Images/user.png') }}" alt="Translation" class="w-16 h-16 group-hover:scale-110 transition-transform" loading="lazy">
                     </div>
@@ -83,7 +83,7 @@
                 </div>
 
                 <!-- Admin & Support -->
-                <div class="bg-[#1E1E1E] rounded-xl p-6 text-center hover:bg-[#333333] transition-colors cursor-pointer group border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-6 text-center hover:opacity-90 transition-colors cursor-pointer group border-2 border-yellow-400">
                     <div class="mb-4 flex justify-center">
                         <img src="{{ asset('Images/user (1).png') }}" alt="Admin & Support" class="w-16 h-16 group-hover:scale-110 transition-transform" loading="lazy">
                     </div>
@@ -91,7 +91,7 @@
                 </div>
 
                 <!-- Finance & Accounting -->
-                <div class="bg-[#1E1E1E] rounded-xl p-6 text-center hover:bg-[#333333] transition-colors cursor-pointer group border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-6 text-center hover:opacity-90 transition-colors cursor-pointer group border-2 border-yellow-400">
                     <div class="mb-4 flex justify-center">
                         <img src="{{ asset('Images/balance.png') }}" alt="Finance & Accounting" class="w-16 h-16 group-hover:scale-110 transition-transform" loading="lazy">
                     </div>
@@ -99,7 +99,7 @@
                 </div>
 
                 <!-- Legal -->
-                <div class="bg-[#1E1E1E] rounded-xl p-6 text-center hover:bg-[#333333] transition-colors cursor-pointer group border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-6 text-center hover:opacity-90 transition-colors cursor-pointer group border-2 border-yellow-400">
                     <div class="mb-4 flex justify-center">
                         <img src="{{ asset('Images/fountain-pen-close-up.png') }}" alt="Legal" class="w-16 h-16 group-hover:scale-110 transition-transform" loading="lazy">
                     </div>
@@ -107,7 +107,7 @@
                 </div>
 
                 <!-- HR & Training -->
-                <div class="bg-[#1E1E1E] rounded-xl p-6 text-center hover:bg-[#333333] transition-colors cursor-pointer group border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-6 text-center hover:opacity-90 transition-colors cursor-pointer group border-2 border-yellow-400">
                     <div class="mb-4 flex justify-center">
                         <img src="{{ asset('Images/user.png') }}" alt="HR & Training" class="w-16 h-16 group-hover:scale-110 transition-transform" loading="lazy">
                     </div>
@@ -115,7 +115,7 @@
                 </div>
 
                 <!-- Engineering & Architecture -->
-                <div class="bg-[#1E1E1E] rounded-xl p-6 text-center hover:bg-[#333333] transition-colors cursor-pointer group border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-6 text-center hover:opacity-90 transition-colors cursor-pointer group border-2 border-yellow-400">
                     <div class="mb-4 flex justify-center">
                         <img src="{{ asset('Images/cogwheel-setting.png') }}" alt="Engineering & Architecture" class="w-16 h-16 group-hover:scale-110 transition-transform" loading="lazy">
                     </div>
@@ -133,7 +133,7 @@
             <div class="grid md:grid-cols-3 gap-8">
                 <!-- Post Jobs -->
                 
-                <div class="bg-[#1E1E1E] rounded-xl p-8 text-center transition-colors border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-8 text-center transition-colors border-2 border-yellow-400">
                     <div class="mb-6 flex justify-center">
                         <img src="{{ asset('Images/we-are-hiring-digital-collage.jpg') }}" alt="Post Jobs" class="w-32 h-24 object-cover rounded-lg" loading="lazy">
                     </div>
@@ -151,7 +151,7 @@
 
                 <!-- Hire Experts -->
                 
-                <div class="bg-[#1E1E1E] rounded-xl p-8 text-center transition-colors border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-8 text-center transition-colors border-2 border-yellow-400">
                     <div class="mb-6 flex justify-center">
                         <img src="{{ asset('Images/interviewer-reading-applicants-long-resume.jpg') }}" alt="Hire Experts" class="w-32 h-24 object-cover rounded-lg" loading="lazy">
                     </div>
@@ -169,7 +169,7 @@
 
                 <!-- Pay When Work is Done -->
                 
-                <div class="bg-[#1E1E1E] rounded-xl p-8 text-center transition-colors border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-8 text-center transition-colors border-2 border-yellow-400">
                     <div class="mb-6 flex justify-center">
                         <img src="{{ asset('Images/close-up-hispanic-man-giving-his-credit-card-sales-representative-travel-agency-pay-his-business-trip-holiday-vacation.jpg') }}" alt="Pay When Work is Done" class="w-32 h-24 object-cover rounded-lg" loading="lazy">
                     </div>
@@ -196,7 +196,7 @@
             <div class="grid md:grid-cols-3 gap-8">
                 <!-- Create Profile -->
                 
-                <div class="bg-[#1E1E1E] rounded-xl p-8 text-center transition-colors border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-8 text-center transition-colors border-2 border-yellow-400">
                     <div class="mb-6 flex justify-center">
                         <img src="{{ asset('Images/Professional-Overview-of-Customer-Profile-with-Challenges-and-Benefits.png') }}" alt="Pay When Work is Done" class="w-32 h-24 object-cover rounded-lg" loading="lazy">
                     </div>
@@ -214,7 +214,7 @@
 
                 <!-- Find Jobs -->
                 
-                <div class="bg-[#1E1E1E] rounded-xl p-8 text-center transition-colors border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-8 text-center transition-colors border-2 border-yellow-400">
                     <div class="mb-6 flex justify-center">
                         <img src="{{ asset('Images/pexels-fauxels-3184465-760x430.jpg') }}" alt="Pay When Work is Done" class="w-32 h-24 object-cover rounded-lg" loading="lazy">
                     </div>
@@ -232,7 +232,7 @@
 
                 <!-- Get Paid -->
                 
-                <div class="bg-[#1E1E1E] rounded-xl p-8 text-center transition-colors border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-8 text-center transition-colors border-2 border-yellow-400">
                     <div class="mb-6 flex justify-center">
                         <img src="{{ asset('Images/Freelancer-News-Image-Size-7-750x350.png') }}" alt="Pay When Work is Done" class="w-32 h-24 object-cover rounded-lg" loading="lazy">
                     </div>
@@ -256,7 +256,7 @@
 
             <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
                 <!-- Marketplace -->
-                <div class="bg-[#1E1E1E] rounded-xl p-8 border-2 border-gray-700 hover:border-yellow-400 transition-colors">
+                <div class="card-bg rounded-xl p-8 border-2 border-gray-700 hover:border-yellow-400 transition-colors">
                     <div class="flex items-center justify-between mb-6">
                         <h3 class="text-xl font-bold">MARKETPLACE</h3>
                         <span class="bg-green-600 text-white px-3 py-1 rounded-full text-sm">5% FEE AFTER HIRING</span>
@@ -287,7 +287,7 @@
                 </div>
 
                 <!-- Business Plus -->
-                <div class="bg-[#1E1E1E] rounded-xl p-8 border-2 border-gray-700 hover:border-yellow-400 transition-colors">
+                <div class="card-bg rounded-xl p-8 border-2 border-gray-700 hover:border-yellow-400 transition-colors">
                     <div class="flex items-center justify-between mb-6">
                         <h3 class="text-xl font-bold">BUSINESS PLUS</h3>
                         <span class="bg-blue-600 text-white px-3 py-1 rounded-full text-sm">10% FEE AFTER HIRING</span>

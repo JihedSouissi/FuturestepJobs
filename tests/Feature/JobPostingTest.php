@@ -97,7 +97,7 @@ class JobPostingTest extends TestCase
         $response = $this->actingAs($user)->get('/my-jobs');
 
         $response->assertStatus(200);
-        $response->assertSee("You haven&#039;t posted any jobs yet.");
+        $response->assertSee("You haven't posted any jobs yet.");
     }
 
     /** @test */

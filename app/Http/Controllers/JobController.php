@@ -16,16 +16,22 @@ class JobController extends Controller
     public function create()
     {
         $categories = [
-            'Development',
+            'Web Development',
+            'Mobile Development',
+            'Design',
             'Design & Creative',
-            'AI Services',
+            'Writing',
+            'Marketing',
             'Marketing & Sales',
+            'Data Entry',
+            'AI Services',
             'Translation',
             'Admin & Support',
             'Finance & Accounting',
             'Legal',
             'HR & Training',
             'Engineering & Architecture',
+            'General',
         ];
         return view('jobs.create', compact('categories'));
     }
@@ -33,16 +39,22 @@ class JobController extends Controller
     public function store(Request $request)
     {
         $categories = [
-            'Development',
+            'Web Development',
+            'Mobile Development',
+            'Design',
             'Design & Creative',
-            'AI Services',
+            'Writing',
+            'Marketing',
             'Marketing & Sales',
+            'Data Entry',
+            'AI Services',
             'Translation',
             'Admin & Support',
             'Finance & Accounting',
             'Legal',
             'HR & Training',
             'Engineering & Architecture',
+            'General',
         ];
 
         $validated = $request->validate([

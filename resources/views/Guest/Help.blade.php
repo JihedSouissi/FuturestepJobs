@@ -7,7 +7,7 @@
             <div class="grid md:grid-cols-1 gap-8">
                 <!-- Post Jobs -->
                 <a href="{{ route('register') }}">
-                <div class="bg-[#1E1E1E] rounded-xl p-20 text-center transition-colors border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-20 text-center transition-colors border-2 border-yellow-400">
                     <div class="mb-6 flex justify-center">
                         <img src="{{ asset('Images/we-are-hiring-digital-collage.jpg') }}" alt="Post Jobs" class="w-80 h-60 object-cover rounded-lg" loading="lazy">
                     </div>
@@ -20,7 +20,7 @@
 
                 <!-- Hire Experts -->
                 <a href="{{ route('register') }}">
-                <div class="bg-[#1E1E1E] rounded-xl p-20 text-center transition-colors border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-20 text-center transition-colors border-2 border-yellow-400">
                     <div class="mb-6 flex justify-center">
                         <img src="{{ asset('Images/interviewer-reading-applicants-long-resume.jpg') }}" alt="Hire Experts" class="w-80 h-60 object-cover rounded-lg" loading="lazy">
                     </div>
@@ -33,7 +33,7 @@
 
                 <!-- Pay When Work is Done -->
                 <a href="{{ route('register') }}">
-                <div class="bg-[#1E1E1E] rounded-xl p-20 text-center transition-colors border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-20 text-center transition-colors border-2 border-yellow-400">
                     <div class="mb-6 flex justify-center">
                         <img src="{{ asset('Images/close-up-hispanic-man-giving-his-credit-card-sales-representative-travel-agency-pay-his-business-trip-holiday-vacation.jpg') }}" alt="Pay When Work is Done" class="w-80 h-60 object-cover rounded-lg" loading="lazy">
                     </div>
@@ -55,7 +55,7 @@
             <div class="grid md:grid-cols-1 gap-8">
                 <!-- Create Profile -->
                 <a href="{{ route('register') }}">
-                <div class="bg-[#1E1E1E] rounded-xl p-20 text-center transition-colors border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-20 text-center transition-colors border-2 border-yellow-400">
                     <div class="mb-6 flex justify-center">
                         <img src="{{ asset('Images/Professional-Overview-of-Customer-Profile-with-Challenges-and-Benefits.png') }}" alt="Create Profile" class="w-80 h-60 object-cover rounded-lg" loading="lazy">
                     </div>
@@ -68,7 +68,7 @@
 
                 <!-- Find Jobs -->
                 <a href="{{ route('register') }}">
-                <div class="bg-[#1E1E1E] rounded-xl p-20 text-center transition-colors border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-20 text-center transition-colors border-2 border-yellow-400">
                     <div class="mb-6 flex justify-center">
                         <img src="{{ asset('Images/pexels-fauxels-3184465-760x430.jpg') }}" alt="Find Jobs" class="w-80 h-60 object-cover rounded-lg" loading="lazy">
                     </div>
@@ -81,7 +81,7 @@
 
                 <!-- Get Paid -->
                 <a href="{{ route('register') }}">
-                <div class="bg-[#1E1E1E] rounded-xl p-20 text-center transition-colors border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-20 text-center transition-colors border-2 border-yellow-400">
                     <div class="mb-6 flex justify-center">
                         <img src="{{ asset('Images/Freelancer-News-Image-Size-7-750x350.png') }}" alt="Get Paid" class="w-80 h-60 object-cover rounded-lg" loading="lazy">
                     </div>

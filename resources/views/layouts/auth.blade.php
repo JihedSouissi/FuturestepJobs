@@ -36,7 +36,7 @@
         }
     </style>
 </head>
-<body class="font-popins text-white overflow-x-hidden overflow-y-hidden bg-[#151515] flex justify-center items-center min-h-screen">
+<body class="font-popins text-white overflow-x-hidden overflow-y-hidden body-bg flex justify-center items-center min-h-screen">
     <div class="flex w-full h-screen">
         <div class="w-1/2 flex justify-center items-center">
             <main>

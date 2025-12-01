@@ -83,7 +83,7 @@ $user = Auth::user();
             <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 md:mb-16">QUICK ACTIONS</h2>
             
             <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-                <a href="{{ route('jobs.index') }}" class="card-bg rounded-xl p-6 text-center hover:bg-[#333333] transition-all cursor-pointer group">
+                <a href="{{ route('jobs.index') }}" class="card-bg rounded-xl p-6 text-center hover:opacity-90 transition-all cursor-pointer group">
                     <div class="mb-4 flex justify-center">
                         <div class="w-20 h-20 bg-yellow-400 rounded-full flex items-center justify-center">
                             <img src="{{ asset('Images/maps-and-flags.png') }}" alt="Browse Jobs" class="w-10 h-10 object-contain group-hover:scale-110 transition-transform" loading="lazy">
@@ -92,7 +92,7 @@ $user = Auth::user();
                     <h3 class="font-semibold text-sm">BROWSE JOBS</h3>
                 </a>
 
-                <a href="{{ route('jobs.create') }}" class="card-bg rounded-xl p-6 text-center hover:bg-[#333333] transition-all cursor-pointer group">
+                <a href="{{ route('jobs.create') }}" class="card-bg rounded-xl p-6 text-center hover:opacity-90 transition-all cursor-pointer group">
                     <div class="mb-4 flex justify-center">
                         <div class="w-20 h-20 bg-yellow-400 rounded-full flex items-center justify-center">
                             <img src="{{ asset('Images/thunder.png') }}" alt="Post New Job" class="w-10 h-10 object-contain group-hover:scale-110 transition-transform" loading="lazy">
@@ -101,7 +101,7 @@ $user = Auth::user();
                     <h3 class="font-semibold text-sm">POST NEW JOB</h3>
                 </a>
 
-                <a href="{{ route('jobs.my') }}" class="card-bg rounded-xl p-6 text-center hover:bg-[#333333] transition-all cursor-pointer group">
+                <a href="{{ route('jobs.my') }}" class="card-bg rounded-xl p-6 text-center hover:opacity-90 transition-all cursor-pointer group">
                     <div class="mb-4 flex justify-center">
                         <div class="w-20 h-20 bg-yellow-400 rounded-full flex items-center justify-center">
                             <img src="{{ asset('Images/user.png') }}" alt="My Jobs" class="w-10 h-10 object-contain group-hover:scale-110 transition-transform" loading="lazy">
@@ -110,7 +110,7 @@ $user = Auth::user();
                     <h3 class="font-semibold text-sm">MY JOBS</h3>
                 </a>
 
-                <a href="{{ route('profile.edit') }}" class="card-bg rounded-xl p-6 text-center hover:bg-[#333333] transition-all cursor-pointer group">
+                <a href="{{ route('profile.edit') }}" class="card-bg rounded-xl p-6 text-center hover:opacity-90 transition-all cursor-pointer group">
                     <div class="mb-4 flex justify-center">
                         <div class="w-20 h-20 bg-yellow-400 rounded-full flex items-center justify-center">
                             <img src="{{ asset('Images/user (1).png') }}" alt="Profile" class="w-10 h-10 object-contain group-hover:scale-110 transition-transform" loading="lazy">

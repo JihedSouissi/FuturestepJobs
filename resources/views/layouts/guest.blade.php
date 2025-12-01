@@ -36,7 +36,7 @@
         }
     </style>
 </head>
-<body class="font-popins text-white overflow-x-hidden bg-[#151515]">
+<body class="font-popins text-white overflow-x-hidden body-bg">
     @include('layouts.guest-navigation')
     <main>
         {{ $slot }}

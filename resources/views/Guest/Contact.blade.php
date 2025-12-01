@@ -16,7 +16,7 @@
         <div class="container mx-auto px-16">
             <div class="grid lg:grid-cols-2 gap-12">
                 <!-- Contact Form -->
-                <div class="bg-[#1E1E1E] rounded-xl p-8 border-2 border-yellow-400">
+                <div class="card-bg rounded-xl p-8 border-2 border-yellow-400">
                     <h2 class="text-3xl font-bold mb-6 text-center">SEND US A MESSAGE</h2>
 
                     <form class="space-y-6">
@@ -24,7 +24,7 @@
                         <div>
                             <label for="name" class="block text-sm font-medium mb-2">Full Name</label>
                             <input type="text" id="name" name="name"
-                                   class="w-full px-4 py-3 bg-[#1E1E1E] border border-white rounded-md text-white placeholder-gray focus:outline-none focus:border-yellow-400 focus:ring-1 focus:ring-yellow-400 transition-colors"
+                                   class="w-full px-4 py-3 card-bg border border-white rounded-md text-white placeholder-gray focus:outline-none focus:border-yellow-400 focus:ring-1 focus:ring-yellow-400 transition-colors"
                                    placeholder="Enter your full name" required>
                         </div>
 
@@ -32,7 +32,7 @@
                         <div>
                             <label for="email" class="block text-sm font-medium mb-2">Email Address</label>
                             <input type="email" id="email" name="email"
-                                   class="w-full px-4 py-3 bg-[#1E1E1E] border border-white rounded-md text-white placeholder-gray focus:outline-none focus:border-yellow-400 focus:ring-1 focus:ring-yellow-400 transition-colors"
+                                   class="w-full px-4 py-3 card-bg border border-white rounded-md text-white placeholder-gray focus:outline-none focus:border-yellow-400 focus:ring-1 focus:ring-yellow-400 transition-colors"
                                    placeholder="Enter your email address" required>
                         </div>
 
@@ -40,7 +40,7 @@
                         <div>
                             <label for="subject" class="block text-sm font-medium mb-2">Subject</label>
                             <select id="subject" name="subject"
-                                   class="w-full px-4 py-3 bg-[#1E1E1E] border border-white rounded-md text-white placeholder-gray focus:outline-none focus:border-yellow-400 focus:ring-1 focus:ring-yellow-400 transition-colors" required>
+                                   class="w-full px-4 py-3 card-bg border border-white rounded-md text-white placeholder-gray focus:outline-none focus:border-yellow-400 focus:ring-1 focus:ring-yellow-400 transition-colors" required>
                                 <option value="">Select a subject</option>
                                 <option value="general">General Inquiry</option>
                                 <option value="support">Technical Support</option>
@@ -55,7 +55,7 @@
                         <div>
                             <label for="message" class="block text-sm font-medium mb-2">Message</label>
                             <textarea id="message" name="message" rows="6"
-                                      class="w-full px-4 py-3 bg-[#1E1E1E] border border-white rounded-md text-white placeholder-gray-400 focus:outline-none focus:border-yellow-400 focus:ring-1 focus:ring-yellow-400 transition-colors resize-vertical"
+                                      class="w-full px-4 py-3 card-bg border border-white rounded-md text-white placeholder-gray-400 focus:outline-none focus:border-yellow-400 focus:ring-1 focus:ring-yellow-400 transition-colors resize-vertical"
                                       placeholder="Tell us how we can help you..." required></textarea>
                         </div>
 
@@ -69,7 +69,7 @@
 
                 <!-- Contact Information -->
                 <div class="space-y-8">
-                    <div class="bg-[#1E1E1E] rounded-xl p-8 border-2 border-yellow-400">
+                    <div class="card-bg rounded-xl p-8 border-2 border-yellow-400">
                         <h3 class="text-2xl font-bold mb-6 text-center">GET IN TOUCH</h3>
 
                         <div class="space-y-6">
@@ -124,7 +124,7 @@
                     </div>
 
                     <!-- FAQ Section -->
-                    <div class="bg-[#1E1E1E] rounded-xl p-8 border-2 border-yellow-400">
+                    <div class="card-bg rounded-xl p-8 border-2 border-yellow-400">
                         <h3 class="text-2xl font-bold mb-6 text-center">FREQUENTLY ASKED QUESTIONS</h3>
 
                         <div class="space-y-4">

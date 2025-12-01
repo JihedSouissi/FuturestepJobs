@@ -10,7 +10,7 @@
             <form method="GET" action="{{ route('jobs.index') }}" class="grid grid-cols-1 md:grid-cols-5 gap-4 items-end">
                 <div class="col-span-1 md:col-span-1">
                     <label for="category" class="block text-gray-300 text-sm font-bold mb-2">Category</label>
-                    <select name="category" id="category" class="custom-select form-select block w-full bg-[#151515] border border-gray-600 text-white py-2 px-3 rounded-md focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                    <select name="category" id="category" class="custom-select form-select block w-full body-bg border border-gray-600 text-white py-2 px-3 rounded-md focus:outline-none focus:ring-2 focus:ring-yellow-500">
                         <option value="">All Categories</option>
                         @foreach($categories as $cat)
                             <option value="{{ $cat }}" {{ request('category') === $cat ? 'selected' : '' }}>{{ $cat }}</option>
@@ -20,8 +20,8 @@
                 <div class="col-span-1 md:col-span-2">
                     <label class="block text-gray-300 text-sm font-bold mb-2">Budget Range</label>
                     <div class="flex space-x-2">
-                        <input type="number" name="budget_min" id="budget_min" class="form-control block w-1/2 bg-[#151515] border border-gray-600 text-white py-2 px-3 rounded-md focus:outline-none focus:ring-2 focus:ring-yellow-500" value="{{ request('budget_min') }}" placeholder="Min $">
-                        <input type="number" name="budget_max" id="budget_max" class="form-control block w-1/2 bg-[#151515] border border-gray-600 text-white py-2 px-3 rounded-md focus:outline-none focus:ring-2 focus:ring-yellow-500" value="{{ request('budget_max') }}" placeholder="Max $">
+                        <input type="number" name="budget_min" id="budget_min" class="form-control block w-1/2 body-bg border border-gray-600 text-white py-2 px-3 rounded-md focus:outline-none focus:ring-2 focus:ring-yellow-500" value="{{ request('budget_min') }}" placeholder="Min $">
+                        <input type="number" name="budget_max" id="budget_max" class="form-control block w-1/2 body-bg border border-gray-600 text-white py-2 px-3 rounded-md focus:outline-none focus:ring-2 focus:ring-yellow-500" value="{{ request('budget_max') }}" placeholder="Max $">
                     </div>
                 </div>
                 <div class="col-span-1 md:col-span-2 flex space-x-2">
