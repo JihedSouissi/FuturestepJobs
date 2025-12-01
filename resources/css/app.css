@@ -4,13 +4,22 @@
 
 /* Content from resources/css/welcome.css */
 @layer components {
-    /* Base background styles */
+    :root {
+        /* restore original flat background requested by user */
+        --body-bg: #151515;
+        --section-bg: linear-gradient(180deg, rgba(255,255,255,0.02) 0%, rgba(255,255,255,0.01) 100%);
+        --card-bg: #1E1E1E; /* slightly lighter/differentiated from body to make cards readable */
+        --main-btn-bg: linear-gradient(90deg, #fbbf24 0%, #f59e0b 100%);
+        --secondary-btn-bg: transparent;
+    }
+
     .header-bg {
         background-color: #151515;
     }
 
     .body-bg {
-        background-color: #151515;
+        /* flat dark background per request */
+        background: var(--body-bg);
     }
 
     .hero-bg {
@@ -18,15 +27,15 @@
     }
 
     .section-bg {
-        background-color: #151515;
+        /* slightly lighter section band to separate content areas */
+        background: var(--section-bg);
     }
-
     /* Main graphic styling */
     .main-graphic {
         width: 24rem;
         height: 24rem;
         object-fit: cover;
-        border-radius: 50%;
+        background: var(--main-btn-bg);
     }
 
     /* Custom animations for the welcome page */
@@ -218,14 +227,17 @@
     }
 
     .card-bg {
-        background-color: #1E1E1E;
-        border: 2px solid #fbbf24;
+        /* cards should be slightly lifted, subtle border and shadow */
+        background-color: rgba(17, 24, 39, 0.85); /* dark slate */
+        border: 1px solid rgba(255,255,255,0.04);
+        box-shadow: 0 6px 18px rgba(2,6,23,0.6);
     }
 
     .card-bg:hover {
-
-        transform: translateY(-5px);
-        transition: background-color 0.3s ease, transform 0.3s ease;
+        transform: translateY(-6px);
+        transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+        box-shadow: 0 16px 40px rgba(2,6,23,0.7);
+        border-color: rgba(251,191,36,0.15); /* subtle brand hint */
     }
     .cardv2-bg {
         background-color: #1E1E1E;
@@ -233,14 +245,17 @@
     }
 
     .main-btn {
-        background-color: #fbbf24;
-        color: #151515;
-        border: 2px solid #fbbf24;
+        background: linear-gradient(90deg, #fbbf24 0%, #f59e0b 100%);
+        color: #0b1220;
+        border: 0;
+        box-shadow: 0 6px 16px rgba(245,158,11,0.16);
+        transition: all 180ms ease-in-out;
     }
 
     .main-btn:hover {
-        background-color: transparent;
-        color: #fbbf24;
+        transform: translateY(-2px);
+        box-shadow: 0 18px 40px rgba(245,158,11,0.18);
+        filter: brightness(1.02);
     }
 
     .main1-btn {
@@ -250,13 +265,15 @@
     }
 
     .secondary-btn {
-        border: 2px solid #fbbf24;
-        color: #fbbf24;
+        border: 1px solid rgba(255,255,255,0.08);
+        color: rgba(255,255,255,0.85);
+        background: transparent;
     }
 
     .secondary-btn:hover {
-        background-color: #fbbf24;
-        color: #151515;
+        background-color: rgba(255,255,255,0.04);
+        color: #fbbf24;
+        border-color: rgba(251,191,36,0.12);
     }
 
     .custom-select {

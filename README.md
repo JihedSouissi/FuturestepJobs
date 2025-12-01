@@ -64,3 +64,9 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+---
+
+## Switching to PostgreSQL
+
+This project can be configured to use PostgreSQL for local development or production. See `docs/SWITCH_TO_POSTGRES.md` for detailed steps: installing Postgres, enabling PHP's pgsql/pdo_pgsql extension, updating `.env`, and migrating existing MySQL data.

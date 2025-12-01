@@ -85,8 +85,8 @@
                 </x-dropdown>
                 @endauth
                 @guest
-                <a href="{{ route('signup') }}" class="text-gray-300 hover:text-yellow-400 transition-colors">Sign up</a>
-                <a href="{{ route('signin') }}" class="ml-4 bg-yellow-400 text-gray-900 px-4 py-2 rounded-md hover:bg-yellow-300 transition-colors font-medium">Sign in</a>
+                <a href="{{ route('register') }}" class="text-gray-300 hover:text-yellow-400 transition-colors">Sign up</a>
+                <a href="{{ route('login') }}" class="ml-4 bg-yellow-400 text-gray-900 px-4 py-2 rounded-md hover:bg-yellow-300 transition-colors font-medium">Sign in</a>
                 @endguest
             </div>
 
@@ -161,10 +161,10 @@
                 <x-responsive-nav-link :href="route('contact')" :active="request()->routeIs('contact')" class="px-4 py-2">
                     {{ __('Contact') }}
                 </x-responsive-nav-link>
-                <x-responsive-nav-link :href="route('signup')" class="px-4 py-2">
+                <x-responsive-nav-link :href="route('register')" class="px-4 py-2">
                     {{ __('Sign up') }}
                 </x-responsive-nav-link>
-                <x-responsive-nav-link :href="route('signin')" class="px-4 py-2">
+                <x-responsive-nav-link :href="route('login')" class="px-4 py-2">
                     {{ __('Sign in') }}
                 </x-responsive-nav-link>
             </div>

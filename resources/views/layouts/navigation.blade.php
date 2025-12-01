@@ -1,4 +1,4 @@
-<nav x-data="{ open: false }" class="bg-[#151515]">
+<nav x-data="{ open: false }" class="bg-gradient-to-r from-app-dark via-app-slate to-app-dark shadow-sm border-b border-gray-800">
     <!-- Primary Navigation Menu -->
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex justify-between h-16 items-center">
@@ -43,11 +43,11 @@
             </div>
 
             <!-- Right Section: Settings Dropdown -->
-            <div class="hidden sm:flex sm:items-center sm:ml-6 bg-[#1E1E1E]">
+            <div class="hidden sm:flex sm:items-center sm:ml-6">
                 @auth
                 <x-dropdown align="right" width="48" contentClasses="py-1 bg-[#1E1E1E]">
                     <x-slot name="trigger">
-                        <button type="button" class="inline-flex items-center px-3 py-2 border border-transparent text-sm leading-4 font-medium rounded-md text-white bg-[#151515] hover:text-[#fbbf24] focus:outline-none transition ease-in-out duration-150">
+                        <button type="button" class="inline-flex items-center px-3 py-2 border border-transparent text-sm leading-4 font-medium rounded-md text-white bg-transparent hover:text-brand-400 focus:outline-none transition ease-in-out duration-150">
                             <div>{{ Auth::user()->name ?? 'Guest' }}</div>
 
                             <div class="ml-1">
@@ -59,14 +59,14 @@
                     </x-slot>
 
                     <x-slot name="content">
-                        <div class="bg-[#1E1E1E] rounded-md shadow-lg">
-                            <x-dropdown-link :href="route('jobs.my')" class="text-white hover:text-[#fbbf24] bg-[#1E1E1E]">
+                        <div class="card-bg rounded-md shadow-lg">
+                            <x-dropdown-link :href="route('jobs.my')" class="text-white hover:text-brand-400">
                                 {{ __('My Jobs') }}
                             </x-dropdown-link>
                             <x-dropdown-link :href="route('applications.index')" class="text-white hover:text-[#fbbf24] bg-[#1E1E1E]">
                                 {{ __('My Applications') }}
                             </x-dropdown-link>
-                            <x-dropdown-link :href="route('profile.edit')" class="text-white hover:text-[#fbbf24] bg-[#1E1E1E]">
+                            <x-dropdown-link :href="route('profile.edit')" class="text-white hover:text-brand-400">
                                 {{ __('Edit Profile') }}
                             </x-dropdown-link>
 
@@ -76,7 +76,7 @@
 
                                 <x-dropdown-link :href="route('logout')"
                                         onclick="event.preventDefault();
-                                                    this.closest('form').submit();" class="text-white hover:text-[#fbbf24] bg-[#1E1E1E]">
+                                                    this.closest('form').submit();" class="text-white hover:text-brand-400">
                                     {{ __('Log Out') }}
                                 </x-dropdown-link>
                             </form>
@@ -85,8 +85,8 @@
                 </x-dropdown>
                 @endauth
                 @guest
-                <a href="{{ route('signup') }}" class="text-gray-300 hover:text-yellow-400 transition-colors">Sign up</a>
-                <a href="{{ route('signin') }}" class="bg-yellow-400 text-gray-900 px-4 py-2 rounded-md hover:bg-yellow-300 transition-colors font-medium">Sign in</a>
+                <a href="{{ route('register') }}" class="secondary-btn px-3 py-2 rounded-md ml-2">Sign up</a>
+                <a href="{{ route('login') }}" class="main-btn px-4 py-2 rounded-md ml-3 font-medium">Sign in</a>
                 @endguest
             </div>
 
@@ -161,10 +161,10 @@
                 <x-responsive-nav-link :href="route('contact')" :active="request()->routeIs('contact')" class="px-4 py-2">
                     {{ __('Contact') }}
                 </x-responsive-nav-link>
-                <x-responsive-nav-link :href="route('signup')" class="px-4 py-2">
+                <x-responsive-nav-link :href="route('register')" class="px-4 py-2">
                     {{ __('Sign up') }}
                 </x-responsive-nav-link>
-                <x-responsive-nav-link :href="route('signin')" class="px-4 py-2">
+                <x-responsive-nav-link :href="route('login')" class="px-4 py-2">
                     {{ __('Sign in') }}
                 </x-responsive-nav-link>
             </div>

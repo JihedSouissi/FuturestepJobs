@@ -141,7 +141,7 @@
                     <p class="text-gray-300 text-sm leading-relaxed">
                         Start by creating a detailed job post outlining your project requirements, budget, and timeline.
                     </p>
-                    <a href="{{ route('signup') }}">
+                    <a href="{{ route('register') }}">
                     <button class="mt-6 bg-yellow-400 text-gray-900 px-6 py-2 rounded-md hover:bg-yellow-300 transition-colors font-medium">
                         Create a job post
                     </button>
@@ -159,7 +159,7 @@
                     <p class="text-gray-300 text-sm leading-relaxed">
                         Screen, interview, or book a consult with an expert before hiring.
                     </p>
-                    <a href="{{ route('signup') }}">
+                    <a href="{{ route('register') }}">
                     <button class="mt-6 bg-yellow-400 text-gray-900 px-6 py-2 rounded-md hover:bg-yellow-300 transition-colors font-medium">
                         Explore experts
                     </button>
@@ -177,7 +177,7 @@
                     <p class="text-gray-300 text-sm leading-relaxed">
                         Release payments after approving work, by milestone or upon project completion.
                     </p>
-                    <a href="{{ route('signup') }}">
+                    <a href="{{ route('register') }}">
                     <button class="mt-6 bg-yellow-400 text-gray-900 px-6 py-2 rounded-md hover:bg-yellow-300 transition-colors font-medium">
                         View pricing
                     </button>
@@ -204,7 +204,7 @@
                     <p class="text-gray-300 text-sm leading-relaxed">
                         Create your profile to highlight your best work and attract top clients.
                     </p>
-                    <a href="{{ route('signup') }}">
+                    <a href="{{ route('register') }}">
                     <button class="mt-6 bg-yellow-400 text-gray-900 px-6 py-2 rounded-md hover:bg-yellow-300 transition-colors font-medium">
                         Create profile
                     </button>
@@ -222,7 +222,7 @@
                     <p class="text-gray-300 text-sm leading-relaxed">
                         Negotiate rates for the projects you want or reply to invites from clients.
                     </p>
-                    <a href="{{ route('signup') }}">
+                    <a href="{{ route('register') }}">
                     <button class="mt-6 bg-yellow-400 text-gray-900 px-6 py-2 rounded-md hover:bg-yellow-300 transition-colors font-medium">
                         Find jobs
                     </button>
@@ -240,7 +240,7 @@
                     <p class="text-gray-300 text-sm leading-relaxed">
                         Land a contract, do the work you love <br>and get paid on time.
                     </p>
-                    <a href="{{ route('signup') }}">
+                    <a href="{{ route('register') }}">
                     <button class="mt-6 bg-yellow-400 text-gray-900 px-6 py-2 rounded-md hover:bg-yellow-300 transition-colors font-medium">
                         View payments
                     </button>
